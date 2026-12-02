@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 import { useAppTheme } from '../../styles/hooks.ts';
 import { defineStyles } from '../../styles/defineStyles.ts';
 
-interface ErrorProps {
+interface ErrorPageProps {
 	errorCode: number;
 }
 
@@ -17,7 +17,7 @@ const containerStyles = defineStyles({
 	textAlign: 'center',
 });
 
-export const Error = ({ errorCode }: ErrorProps) => {
+export const ErrorPage = ({ errorCode }: ErrorPageProps) => {
 	// Still needed for typography — spacing, colors and shadows are tokens inside defineStyles()
 	const theme = useAppTheme();
 

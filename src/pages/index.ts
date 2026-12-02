@@ -1,2 +1,2 @@
 export { Homepage } from './Homepage';
-export { Error } from './Error';
+export { ErrorPage } from './ErrorPage';

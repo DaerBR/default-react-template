@@ -2,7 +2,7 @@ import { BrowserRouter, Route, Routes } from 'react-router';
 import { ThemeProvider } from '@emotion/react';
 import { Toaster } from 'sonner';
 
-import { Error, Homepage } from './pages';
+import { ErrorPage, Homepage } from './pages';
 import { theme } from './styles/theme.ts';
 import { useApiNavigate } from './api/apiRequest.ts';
 import './index.css';
@@ -18,8 +18,8 @@ const AppRoutes = () => {
 			<Toaster />
 			<Routes>
 				<Route path="/" element={<Homepage />} />
-				<Route path="/not-found" element={<Error errorCode={404} />} />
-				<Route path="*" element={<Error errorCode={404} />} />
+				<Route path="/not-found" element={<ErrorPage errorCode={404} />} />
+				<Route path="*" element={<ErrorPage errorCode={404} />} />
 			</Routes>
 		</>
 	);
